@@ -3,15 +3,15 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
 Championat
 Chatujme.cz
 Codolio
-DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+HackerRank
 Hashnode
+Houzz
 Hubski
 Instapaper
 Kongregate
@@ -20,6 +20,7 @@ Memrise
 Minecraft
 ObservableHQ
 Odysee
+OurDJTalk
 PCGamer
 Rarible
 Realmeye
@@ -44,4 +45,5 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
