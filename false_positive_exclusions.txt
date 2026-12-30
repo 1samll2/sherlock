@@ -4,10 +4,12 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
 Championat
 Chatujme.cz
 Codecademy
 Codolio
+DMOJ
 DeviantArt
 Discord.bio
 GaiaOnline
@@ -35,7 +37,6 @@ TryHackMe
 Velomania
 Vero
 Wikipedia
-Wordnik
 YandexMusic
 authorSTREAM
 dailykos
@@ -45,5 +46,6 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
 xHamster
